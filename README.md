@@ -15,4 +15,4 @@ This repository contains a detailed write-up of the *Junior Security Analyst Int
 In this lab, you'll experience the tasks of a Junior Security Analyst, including monitoring, investigating security alerts, and escalating potential threats. It provides hands-on experience with common security operations duties inside a SOC environment.
 
 ## Link to TryHackMe Room:
-[Junior Security Analyst Intro](https://www.tryhackme.com/room/juniorsecurityanalystintro)
+[Junior Security Analyst Intro](https://tryhackme.com/room/jrsecanalystintrouxo?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&sharerId=61ea99b6a94dd700426a001f)
